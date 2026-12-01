@@ -14,7 +14,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 3.2 kB Used in GitHub's Storage 
+> 📦 48.3 kB Used in GitHub's Storage 
  > 
 > 🏆 1 Contributions in the Year 2026
  > 
@@ -51,13 +51,13 @@ Sunday                   47 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Other                    4 hrs 47 mins       ███████████░░░░░░░░░░░░░░   44.72 % 
-SQL                      1 hr 33 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.50 % 
-TypeScript               1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Java                     57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
-Markdown                 55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+Other                    5 hrs 58 mins       ███████████░░░░░░░░░░░░░░   45.00 % 
+Markdown                 1 hr 30 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+TypeScript               1 hr 22 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+SQL                      1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
+Java                     57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
 ```
 
 
- Last Updated on 30/11/2026 07:07:12 UTC
+ Last Updated on 01/12/2026 15:04:42 UTC
 <!--END_SECTION:waka-->
