@@ -10,11 +10,11 @@
 ---
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-730.54%20thousand%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.00%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 63.5 kB Used in GitHub's Storage 
+> 📦 77.0 kB Used in GitHub's Storage 
  > 
 > 🏆 1 Contributions in the Year 2026
  > 
@@ -27,21 +27,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                83 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
-🌆 Daytime                385 commits         ████████████░░░░░░░░░░░░░   48.73 % 
-🌃 Evening                270 commits         █████████░░░░░░░░░░░░░░░░   34.18 % 
-🌙 Night                  52 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+🌞 Morning                83 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
+🌆 Daytime                394 commits         ████████████░░░░░░░░░░░░░   49.31 % 
+🌃 Evening                270 commits         ████████░░░░░░░░░░░░░░░░░   33.79 % 
+🌙 Night                  52 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
 ```
-📅 **I'm Most Productive on Friday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   160 commits         █████░░░░░░░░░░░░░░░░░░░░   20.25 % 
-Tuesday                  167 commits         █████░░░░░░░░░░░░░░░░░░░░   21.14 % 
-Wednesday                87 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-Thursday                 74 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
-Friday                   173 commits         █████░░░░░░░░░░░░░░░░░░░░   21.90 % 
-Saturday                 82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.38 % 
-Sunday                   47 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
+Monday                   160 commits         █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
+Tuesday                  176 commits         ██████░░░░░░░░░░░░░░░░░░░   22.03 % 
+Wednesday                87 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.89 % 
+Thursday                 74 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
+Friday                   173 commits         █████░░░░░░░░░░░░░░░░░░░░   21.65 % 
+Saturday                 82 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
+Sunday                   47 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
 ```
 
 
@@ -51,13 +51,13 @@ Sunday                   47 commits          █░░░░░░░░░░�
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Other                    7 hrs 51 mins       ██████████████░░░░░░░░░░░   56.98 % 
-Markdown                 2 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
-TypeScript               1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
-SQL                      30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
-Text                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.63 % 
+Other                    9 hrs 53 mins       ███████████████░░░░░░░░░░   59.72 % 
+Markdown                 3 hrs 30 mins       █████░░░░░░░░░░░░░░░░░░░░   21.16 % 
+TypeScript               1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+YAML                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.81 % 
+SQL                      22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
 ```
 
 
- Last Updated on 08/12/2026 10:22:22 UTC
+ Last Updated on 09/12/2026 10:26:46 UTC
 <!--END_SECTION:waka-->
