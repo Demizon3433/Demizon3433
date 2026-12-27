@@ -51,13 +51,13 @@ Sunday                   48 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Other                    3 hrs 24 mins       █████████████░░░░░░░░░░░░   51.16 % 
-Markdown                 2 hrs 55 mins       ███████████░░░░░░░░░░░░░░   43.83 % 
-Python                   13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
-JSON                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
-TypeScript               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+Other                    4 hrs 38 mins       ██████████████░░░░░░░░░░░   54.11 % 
+Markdown                 3 hrs 23 mins       ██████████░░░░░░░░░░░░░░░   39.58 % 
+TypeScript               16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.11 % 
+Python                   11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+JSON                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 ```
 
 
- Last Updated on 26/12/2026 05:09:30 UTC
+ Last Updated on 27/12/2026 04:56:52 UTC
 <!--END_SECTION:waka-->
