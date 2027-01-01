@@ -16,7 +16,7 @@
 
 > 📦 77.0 kB Used in GitHub's Storage 
  > 
-> 🏆 1 Contributions in the Year 2026
+> 🏆 0 Contributions in the Year 2027
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -51,13 +51,13 @@ Sunday                   48 commits          ██░░░░░░░░░�
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Other                    7 hrs 35 mins       ████████████████░░░░░░░░░   63.66 % 
-Markdown                 2 hrs 50 mins       ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
-SQL                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-TypeScript               18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
-Python                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+Other                    7 hrs 59 mins       ██████████████░░░░░░░░░░░   57.61 % 
+Markdown                 3 hrs 41 mins       ███████░░░░░░░░░░░░░░░░░░   26.59 % 
+SQL                      1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.34 % 
+TypeScript               45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
+Python                   11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
 ```
 
 
- Last Updated on 31/12/2026 05:37:39 UTC
+ Last Updated on 01/01/2027 05:57:12 UTC
 <!--END_SECTION:waka-->
